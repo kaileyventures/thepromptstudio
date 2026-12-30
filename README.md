@@ -108,4 +108,7 @@ flowchart TD
   2160x2700, 50mm, f/8, ISO 100, auto-pick on
 - Reel cover safe zones and a bottom 12% brand strip are built in
 - Library lives in localStorage, so it is per device
-- Private repo. Built by Yallah Habibi.
+
+---
+
+Developed by Yallah Habibi
