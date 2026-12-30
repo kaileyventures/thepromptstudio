@@ -111,4 +111,4 @@ flowchart TD
 
 ---
 
-Developed by Yallah Habibi
+<p align="center">Developed by <a href="https://yallahhabibi.is-a.dev">Yallah Habibi</a></p>
