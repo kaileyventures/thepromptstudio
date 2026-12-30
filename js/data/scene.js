@@ -1,22 +1,77 @@
 // data/scene.js - background, surface, lighting, colour, composition, shadow.
+// Every background and surface carries its own matching photo, no repeats.
 
 export const backgrounds = [
-  'Plain studio backdrop','Home kitchen counter','Dhaba steel table','Warehouse carton wall',
-  'Cafe wooden shelf','Marble serving table','Leaf and paper flat-lay','Fridge door with chilled bottles',
-  'Golden Temple sarovar edge','White marble courtyard','Festive silk drape','Pastel colour wall',
-  'Rustic wooden planks','Window with monsoon rain','Night market string lights','Halwai shop counter',
-  'Wedding catering table','Birthday party table','Office pantry shelf','Terrace morning sky',
-].map((name,i)=>({ id:'bg-'+i, name }));
+  { id:'bg-0', value:'Plain studio backdrop', name:'Plain studio backdrop', img:'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-1', value:'Home kitchen counter', name:'Home kitchen counter', img:'https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-2', value:'Dhaba steel table', name:'Dhaba steel table', img:'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-3', value:'Warehouse carton wall', name:'Warehouse carton wall', img:'https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-4', value:'Cafe wooden shelf', name:'Cafe wooden shelf', img:'https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-5', value:'Marble serving table', name:'Marble serving table', img:'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-6', value:'Leaf and paper flat-lay', name:'Leaf and paper flat-lay', img:'https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-7', value:'Fridge door with chilled bottles', name:'Fridge door with chilled bottles', img:'https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-8', value:'Golden Temple sarovar edge', name:'Golden Temple sarovar edge', img:'https://images.unsplash.com/photo-1561361058-c24cecae35ca?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-9', value:'White marble courtyard', name:'White marble courtyard', img:'https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-10', value:'Festive silk drape', name:'Festive silk drape', img:'https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-11', value:'Pastel colour wall', name:'Pastel colour wall', img:'https://images.unsplash.com/photo-1579546929518-9e396f3cc809?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-12', value:'Rustic wooden planks', name:'Rustic wooden planks', img:'https://images.unsplash.com/photo-1517219854193-cd7963d98ad4?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-13', value:'Window with monsoon rain', name:'Window with monsoon rain', img:'https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-14', value:'Night market string lights', name:'Night market string lights', img:'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-15', value:'Halwai shop counter', name:'Halwai shop counter', img:'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-16', value:'Wedding catering table', name:'Wedding catering table', img:'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-17', value:'Birthday party table', name:'Birthday party table', img:'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-18', value:'Office pantry shelf', name:'Office pantry shelf', img:'https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-19', value:'Terrace morning sky', name:'Terrace morning sky', img:'https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-20', value:'Bakery counter', name:'Bakery counter', img:'https://images.unsplash.com/photo-1517433367423-c7e5b0f35086?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-21', value:'Juice stall', name:'Juice stall', img:'https://images.unsplash.com/photo-1615478503562-ec2d8aa0e24e?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-22', value:'Tea stall', name:'Tea stall', img:'https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-23', value:'Restaurant table', name:'Restaurant table', img:'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-24', value:'Grocery shelf', name:'Grocery shelf', img:'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-25', value:'Vegetable market', name:'Vegetable market', img:'https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-26', value:'Spice market sacks', name:'Spice market sacks', img:'https://images.unsplash.com/photo-1532336414038-cf19250c5757?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-27', value:'Pottery workshop', name:'Pottery workshop', img:'https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-28', value:'Paper craft desk', name:'Paper craft desk', img:'https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-29', value:'Picnic on the lawn', name:'Picnic on the lawn', img:'https://images.unsplash.com/photo-1414016642750-7fdd78dc33d9?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-30', value:'Beach picnic', name:'Beach picnic', img:'https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-31', value:'Mountain view cafe', name:'Mountain view cafe', img:'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-32', value:'Library table', name:'Library table', img:'https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-33', value:'Workshop bench', name:'Workshop bench', img:'https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-34', value:'Supermarket aisle', name:'Supermarket aisle', img:'https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-35', value:'Hotel buffet counter', name:'Hotel buffet counter', img:'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-36', value:'Rooftop evening', name:'Rooftop evening', img:'https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-37', value:'Garden patio', name:'Garden patio', img:'https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-38', value:'Chai kettle stall', name:'Chai kettle stall', img:'https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=640&q=80' },
+  { id:'bg-39', value:'Indian thali serving', name:'Indian thali serving', img:'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=640&q=80' },
+];
 
 export const surfaces = [
-  'White matte surface','Steel thali','Wooden board','Marble slab','Carton top','Banana leaf',
-  'Brass tray','Silk cloth','Paper sheet','Glass counter','Stone slab','Cotton tablecloth',
-].map((name,i)=>({ id:'sf-'+i, name }));
+  { id:'sf-0', value:'White matte surface', name:'White matte surface', img:'https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-1', value:'Steel thali', name:'Steel thali', img:'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-2', value:'Wooden board', name:'Wooden board', img:'https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-3', value:'Marble slab', name:'Marble slab', img:'https://images.unsplash.com/photo-1541123437800-1bb1317badc2?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-4', value:'Carton top', name:'Carton top', img:'https://images.unsplash.com/photo-1607166452427-7e4477079cb9?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-5', value:'Banana leaf', name:'Banana leaf', img:'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-6', value:'Brass tray', name:'Brass tray', img:'https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-7', value:'Silk cloth', name:'Silk cloth', img:'https://images.unsplash.com/photo-1528459801416-a9e53bbf4e17?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-8', value:'Paper sheet', name:'Paper sheet', img:'https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-9', value:'Glass counter', name:'Glass counter', img:'https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-10', value:'Stone slab', name:'Stone slab', img:'https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-11', value:'Cotton tablecloth', name:'Cotton tablecloth', img:'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-12', value:'Slate board', name:'Slate board', img:'https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-13', value:'Bamboo mat', name:'Bamboo mat', img:'https://images.unsplash.com/photo-1512100356356-de1b84283e18?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-14', value:'Jute fabric', name:'Jute fabric', img:'https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-15', value:'Terracotta tile', name:'Terracotta tile', img:'https://images.unsplash.com/photo-1605146769289-440113cc3d00?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-16', value:'Granite counter', name:'Granite counter', img:'https://images.unsplash.com/photo-1524230572899-a752b3835840?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-17', value:'Linen napkin', name:'Linen napkin', img:'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-18', value:'Copper plate', name:'Copper plate', img:'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-19', value:'Ceramic plate', name:'Ceramic plate', img:'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-20', value:'Concrete surface', name:'Concrete surface', img:'https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-21', value:'Cork board', name:'Cork board', img:'https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-22', value:'Woven basket', name:'Woven basket', img:'https://images.unsplash.com/photo-1595246140625-573b715d11dc?auto=format&fit=crop&w=640&q=80' },
+  { id:'sf-23', value:'Newspaper sheet', name:'Newspaper sheet', img:'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=640&q=80' },
+];
 
-export const lighting = ['Soft window light','Bright daylight','Golden hour','Overhead softbox','Evening warm lamp','String lights','Shade, no harsh shadow'];
-
-export const colours = ['True colour','Warm grade','Cool grade','High saturation','Muted pastel','Rich festive'];
-
-export const compositions = ['Centre hero','Rule of thirds','Stacked group','Diagonal line','Grid catalogue','In-hand scale'];
-
-export const shadows = ['Soft natural shadow','Long evening shadow','No shadow, clean cut-out','Window frame shadow'];
+export const lighting = ['Soft window light','Bright daylight','Golden hour','Overhead softbox','Evening warm lamp','String lights','Shade, no harsh shadow','Morning side light','Candle glow','Overcast soft light'];
+export const colours = ['True colour','Warm grade','Cool grade','High saturation','Muted pastel','Rich festive','Earthy tones','Clean white balance'];
+export const compositions = ['Centre hero','Rule of thirds','Stacked group','Diagonal line','Grid catalogue','In-hand scale','Flat lay spread','Negative space'];
+export const shadows = ['Soft natural shadow','Long evening shadow','No shadow, clean cut-out','Window frame shadow','Hard midday shadow','Reflection on surface'];

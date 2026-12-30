@@ -19,3 +19,10 @@ export function thumbStyle(name) {
   const [wall, floor] = PALETTES[hash(name) % PALETTES.length];
   return `background:linear-gradient(180deg,${wall} 0 64%,${floor} 64% 100%)`;
 }
+
+// Real photo over the CSS scene. If the photo fails to load it removes
+// itself and the CSS scene underneath stays visible.
+export function photoImg(url, label) {
+  if (!url) return '';
+  return `<img class="opt-photo" src="${url}" alt="${label}" onerror="this.remove()">`;
+}

@@ -3,6 +3,7 @@
 - Modular refactor: js split into core, data and ui layers, css split by component, readable formatting, header comment per module
 
 ## Added
+- Photo catalog: 20 designs, 16 looks, 40 backgrounds, 24 surfaces, 100 unique matching stock photos, no duplicates, CSS scene fallback, live preview on background photo
 - Modular vanilla rebuild: product, design, finish, library
 - 23 religion-scoped festival presets, 11 wholesale shot formats
 - Auto-pick and no-repeat shuffle deck

@@ -5,7 +5,7 @@
 Product photo prompts for The Disposable Depot, built as a plain web page.
 No framework, no build step. Open it, pick a scene, copy the prompt.
 
-Vanilla HTML, CSS and JavaScript. The whole thing is about 84 KB.
+Vanilla HTML, CSS and JavaScript. The whole thing is about 84 KB plus stock photo thumbnails.
 
 Live: https://thepromptstudio.pages.dev/
 
@@ -15,9 +15,11 @@ Live: https://thepromptstudio.pages.dev/
   serving state, and 11 shot formats (bulk lot, catalogue sheet,
   multi-angle, in-hand, occasion, godown, size comparison, dhaba,
   eco story, water hero)
-- **02 Design** - design and look pickers, 23 festival presets,
-  background, surface, lighting, angle, lens, aperture, ISO, colour,
-  composition, shadow and image size
+- **02 Design** - 20 designs, 16 looks, 40 backgrounds and 24 surfaces,
+  each with its own matching photo card (100 unique photos, no repeats),
+  23 festival presets, lighting, angle, lens, aperture, ISO, colour,
+  composition, shadow and image size. The live preview uses the chosen
+  background photo. If a photo fails to load, a CSS scene shows instead.
 - **03 Finish** - category, brand-strip safe space, human touch,
   props, keep-out list and negative prompt
 - **Library** - saved prompts in the browser, favourite, reuse, delete

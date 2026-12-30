@@ -12,8 +12,9 @@ export function normalise(option) {
   return typeof option === 'string'
     ? { value: option, label: option, detail: '' }
     : {
-        value: option.id ?? option.name,
+        value: option.value ?? option.id ?? option.name,
         label: option.name,
         detail: option.note || option.mood || option.detail || '',
+        img: option.img || '',
       };
 }

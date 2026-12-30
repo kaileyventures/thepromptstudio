@@ -4,6 +4,7 @@
 import { state } from '../core/state.js';
 import { esc } from './dom.js';
 import { thumbStyle } from './thumb.js';
+import { backgrounds } from '../data/scene.js';
 
 const KNOWN_TONES = {
   'Plain studio backdrop': ['#f4f1ec', '#ddd3c4'],
@@ -20,9 +21,11 @@ export function renderPreview(el) {
     || tone.match(/#[0-9a-f]{6}/gi)
     || ['#eef1f4', '#d7dee6'];
 
+  const bg = backgrounds.find((b) => b.name === state.background);
   el.innerHTML = `
-    <div class="pv-wall" style="background:linear-gradient(180deg,${wall},${wall}dd)"></div>
-    <div class="pv-floor" style="background:${floor}"></div>
+    ${bg && bg.img ? `<img class="pv-bg" src="${bg.img}" alt="" onerror="this.remove()">` : ''}
+    <div class="pv-wall ${bg && bg.img ? 'pv-wall-photo' : ''}" style="background:linear-gradient(180deg,${wall},${wall}dd)"></div>
+    <div class="pv-floor ${bg && bg.img ? 'pv-wall-photo' : ''}" style="background:${floor}"></div>
     ${state.photoUrl
       ? `<img class="pv-photo" src="${state.photoUrl}" alt="Product reference">`
       : `<div class="pv-jar ${flat ? 'pv-flat' : ''}"><span class="pv-lid"></span>

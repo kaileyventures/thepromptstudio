@@ -31,8 +31,8 @@ function render() {
 
   photoPicker(byId('design'), 'design', designs, render, 'Design');
   photoPicker(byId('look'), 'look', looks, render, 'Look');
-  photoPicker(byId('background'), 'background', backgrounds.map((b) => b.name), render, 'Background');
-  photoPicker(byId('surface'), 'surface', surfaces.map((s) => s.name), render, 'Surface');
+  photoPicker(byId('background'), 'background', backgrounds, render, 'Background');
+  photoPicker(byId('surface'), 'surface', surfaces, render, 'Surface');
   photoPicker(byId('lighting'), 'lighting', lighting, render, 'Light');
   photoPicker(byId('angle'), 'angle', angles, render, 'Angle');
   photoPicker(byId('lens'), 'lens', lenses, render, 'Lens');
