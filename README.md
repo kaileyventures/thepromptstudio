@@ -1,3 +1,5 @@
+![Prompt Studio](assets/banner.svg)
+
 # Prompt Studio
 
 Product photo prompts for The Disposable Depot, built as a plain web page.
