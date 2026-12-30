@@ -1,2 +1,95 @@
-# product-prompt-studio
-Product Prompt Studio vanilla web version
+# Prompt Studio
+
+Product photo prompts for The Disposable Depot, built as a plain web page.
+No framework, no build step. Open it, pick a scene, copy the prompt.
+
+Vanilla HTML, CSS and JavaScript. The whole thing is about 84 KB.
+
+## What it does
+
+- **01 Your product** - name, photo, your idea, shot type, pack shot,
+  serving state, and 11 shot formats (bulk lot, catalogue sheet,
+  multi-angle, in-hand, occasion, godown, size comparison, dhaba,
+  eco story, water hero)
+- **02 Design** - design and look pickers, 23 festival presets,
+  background, surface, lighting, angle, lens, aperture, ISO, colour,
+  composition, shadow and image size
+- **03 Finish** - category, brand-strip safe space, human touch,
+  props, keep-out list and negative prompt
+- **Library** - saved prompts in the browser, favourite, reuse, delete
+
+Auto-pick suggests a full scene. Shuffle deals a fresh combination
+without repeating designs. Editing one field locks only that field.
+
+Festival presets are strict. A Sikh festival gets gurdwara scenes and
+langar props, never diya or dhoop. Hindu ritual props stay on Hindu
+festivals. Holi is bold gulal, Lohri is a bonfire. Food in serving
+shots is vegetarian Indian only.
+
+The caption builder writes the shop format with exactly 5 hashtags,
+including #B2B and #Jalandhar.
+
+AI image generation is not part of the static page. It needs a small
+backend so the API key never sits in the page. That is planned as a
+Cloudflare Worker, see ROADMAP.md.
+
+## Run it
+
+Any static server works, ES modules need http:
+
+```sh
+python3 -m http.server 8000
+# open http://localhost:8000
+```
+
+## Structure
+
+```text
+prompt-studio/
+├── index.html            page shell, three steps + library
+├── css/
+│   ├── tokens.css        colours, spacing, type
+│   ├── layout.css        page column, header, sections
+│   └── components.css    pickers, chips, preview frame, buttons
+├── js/
+│   ├── app.js            wiring only, connects everything
+│   ├── state.js          settings, defaults, locks, suggested
+│   ├── prompt.js         prompt, scene prompt, caption, negative
+│   ├── festival.js       festival presets and scoping rules
+│   ├── autopick.js       scene draws, shuffle, no-repeat deck
+│   ├── preview.js        live preview frame and dummy product
+│   ├── pickers.js        photo-card picker, chips, search panel
+│   ├── library.js        saved prompts in localStorage
+│   └── data/
+│       ├── catalog.js    looks, backgrounds, surfaces, lenses
+│       ├── festivals.js  23 festival presets
+│       └── formats.js    11 shot formats
+├── ROADMAP.md
+└── CHANGELOG.md
+```
+
+One module, one job. Data files hold lists, logic files hold rules,
+`app.js` only wires them together.
+
+## How a prompt is built
+
+```mermaid
+flowchart TD
+    A[Your product<br/>name, photo, idea] --> D[Settings state]
+    B[Design pickers<br/>look, background, surface] --> D
+    C[Festival preset<br/>strict scoping] --> D
+    D --> E[Auto-pick and shuffle<br/>no-repeat deck]
+    E --> F[Prompt builder]
+    F --> G[Copy prompt]
+    F --> H[Caption builder<br/>5 hashtags]
+    D --> I[Live preview]
+    F --> J[Save to library]
+```
+
+## Notes
+
+- Default scene: Catalogue Hero, Clean White Studio, 4:5 at
+  2160x2700, 50mm, f/8, ISO 100, auto-pick on
+- Reel cover safe zones and a bottom 12% brand strip are built in
+- Library lives in localStorage, so it is per device
+- Private repo. Built by Yallah Habibi.

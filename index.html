@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Prompt Studio</title>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+  <div class="logo">P</div>
+  <div><h1>Product Prompt Studio</h1><p>The Disposable Depot - prompt builder</p></div>
+  <div class="spacer"></div>
+  <button class="btn btn-brand btn-sm" id="shuffleTop" type="button">&#9860; Shuffle</button>
+</div></header>
+
+<main class="wrap">
+  <section class="section">
+    <div class="sec-head"><span class="sec-num">01</span>
+      <div><h2>Your product</h2><p>Name it, add a reference photo, pick the shot.</p></div></div>
+    <div class="card">
+      <div class="field"><label for="product">Product name</label>
+        <input type="text" id="product" placeholder="e.g. Aluminium Container 750ml"></div>
+      <div class="field"><label>Reference photo</label>
+        <label class="upload" for="photo">
+          <span class="upload-thumb" id="uploadThumb">&#128247;</span>
+          <span><b id="uploadTitle">Add product photo</b>
+          <span>Used in preview. Prompt keeps your exact product.</span></span>
+        </label>
+        <input type="file" id="photo" accept="image/*" hidden></div>
+      <div class="field"><label>Idea</label><div class="chips" id="idea"></div></div>
+      <div class="grid2">
+        <div class="field"><label for="shotType">Shot type</label><select id="shotType"></select></div>
+        <div class="field"><label for="pack">Pack shot</label><select id="pack"></select></div>
+      </div>
+      <div class="field"><label>Serving state</label><div class="chips" id="serving"></div>
+        <p class="hint">Vegetarian Indian food only.</p></div>
+      <div class="field"><label>Shot format</label><div class="chips" id="format"></div></div>
+      <div class="field"><label for="festival">Festival preset</label>
+        <select id="festival"><option value="">No festival</option></select>
+        <p class="hint">Festival locks look, background and surface to that festival only.</p></div>
+    </div>
+    <div class="card">
+      <div class="preview" id="preview"></div>
+      <div class="row">
+        <button class="btn btn-plain" type="button" disabled title="Static page: no AI backend connected">Generate preview (needs AI backend)</button>
+      </div>
+      <p class="note">Live scene sketch. Final image comes from your image tool with the prompt below.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><span class="sec-num">02</span>
+      <div><h2>Design</h2><p>Auto-pick deals a fresh combination. Anything you tap stays locked.</p></div></div>
+    <div class="card">
+      <div class="switch-row">
+        <div class="grow"><b>Auto-pick</b><span>Suggested picks fill the scene for you.</span></div>
+        <button class="btn btn-brand btn-sm" id="autoPick" type="button">Auto-pick</button>
+        <button class="btn btn-plain btn-sm" id="shuffle" type="button">&#9860; Shuffle suggestions</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="field" id="design" data-label="Design"></div>
+      <div class="field" id="look" data-label="Look"></div>
+      <div class="field" id="background" data-label="Background"></div>
+      <div class="field" id="surface" data-label="Surface"></div>
+      <div class="field" id="lighting" data-label="Lighting"></div>
+      <div class="field" id="angle" data-label="Angle"></div>
+    </div>
+    <div class="card">
+      <div class="field" id="lens" data-label="Lens"></div>
+      <div class="grid2">
+        <div class="field"><label for="aperture">Aperture</label><select id="aperture"></select></div>
+        <div class="field"><label for="iso">ISO</label><select id="iso"></select></div>
+      </div>
+      <div class="field" id="colour" data-label="Colour theme"></div>
+      <div class="field" id="composition" data-label="Composition"></div>
+      <div class="field" id="shadow" data-label="Shadow and reflection"></div>
+      <div class="field" id="size" data-label="Image size"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><span class="sec-num">03</span>
+      <div><h2>Finish</h2><p>Props, keep-outs, then copy the prompt.</p></div></div>
+    <div class="card">
+      <div class="field"><label>Props</label><div class="chips" id="props"></div></div>
+      <div class="field"><label>Keep out</label><div class="chips" id="keepOut"></div></div>
+    </div>
+    <div class="card">
+      <div class="field"><label>Prompt</label><div class="output" id="promptOut"></div></div>
+      <div class="field"><label>Negative prompt</label><div class="output" id="negativeOut"></div></div>
+      <div class="field"><label>Caption</label><div class="output" id="captionOut"></div></div>
+      <div class="row">
+        <button class="btn btn-brand" id="copyPrompt" type="button">Copy prompt</button>
+        <button class="btn btn-plain" id="copyNegative" type="button">Copy negative</button>
+        <button class="btn btn-plain" id="copyCaption" type="button">Copy caption</button>
+        <button class="btn btn-plain" id="saveLib" type="button">Save to library</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="sec-head"><span class="sec-num">&#9733;</span>
+      <div><h2>Library</h2><p>Saved prompts, on this device only.</p></div></div>
+    <div id="libraryList"></div>
+  </section>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
