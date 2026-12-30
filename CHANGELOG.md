@@ -9,3 +9,5 @@
 - README banner 1500x500 SVG with shop logo
 
 - Banner text cleaned, pills removed
+
+- Banner final: camera only, no equipment, no business name
