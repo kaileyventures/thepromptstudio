@@ -7,6 +7,8 @@ No framework, no build step. Open it, pick a scene, copy the prompt.
 
 Vanilla HTML, CSS and JavaScript. The whole thing is about 84 KB.
 
+Live: https://kaileyventures.github.io/prompt-studio/
+
 ## What it does
 
 - **01 Your product** - name, photo, your idea, shot type, pack shot,

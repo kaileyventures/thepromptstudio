@@ -15,3 +15,5 @@
 - Banner camera icon from provided SVG, GitHub dark background
 
 - README footer Developed by line, no bullet
+
+- Live on GitHub Pages, repo public
