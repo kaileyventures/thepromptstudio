@@ -1,4 +1,6 @@
 # Integrations
-None live yet. Planned: Cloudflare Worker for AI image generation,
-generic worker name, API key in Worker secret, PIN gate.
+Live: Cloudflare Pages Function /generate + studio-ai Worker handler,
+Workers AI flux-1-schnell, PIN secret in Cloudflare only, never in repo.
 Caption uses shop WhatsApp and website text only.
+
+- Backend: /generate Pages Function + studio-ai handler, Workers AI flux-1-schnell, PIN secret, production live.

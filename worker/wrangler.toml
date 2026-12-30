@@ -1,0 +1,8 @@
+name = "studio-ai"
+main = "studio-ai.js"
+compatibility_date = "2026-12-30"
+workers_dev = false
+
+[ai]
+binding = "AI"
+# STUDIO_PIN is a secret: wrangler secret put STUDIO_PIN

@@ -35,9 +35,11 @@ shots is vegetarian Indian only.
 The caption builder writes the shop format with exactly 5 hashtags,
 including #B2B and #Jalandhar.
 
-AI image generation is not part of the static page. It needs a small
-backend so the API key never sits in the page. That is planned as a
-Cloudflare Worker, see ROADMAP.md.
+Generate preview calls `/generate`, a Pages Function backed by the
+`studio-ai` Worker handler (`worker/handler.js`) with a Workers AI
+binding (`@cf/black-forest-labs/flux-1-schnell`, free tier) and a PIN
+secret. The PIN is asked once and kept in localStorage on that device.
+No API key sits in the page.
 
 ## Run it
 
@@ -83,6 +85,8 @@ prompt-studio/
 │       ├── controls.js     chips, toggles, selects
 │       ├── preview.js      live preview frame
 │       └── library-view.js saved prompt list
+├── worker/               studio-ai handler + wrangler config
+├── functions/generate.js Pages Function, same handler
 ├── .planning/              GSD project docs and codebase map
 ├── ROADMAP.md
 └── CHANGELOG.md

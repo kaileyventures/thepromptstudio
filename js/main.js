@@ -7,6 +7,7 @@ import { autoPick, shuffle } from './core/autopick.js';
 import { buildPrompt, buildNegative } from './core/prompt.js';
 import { buildCaption } from './core/caption.js';
 import { addToLibrary } from './core/library-store.js';
+import { generatePreview } from './core/generate-client.js';
 
 import { designs, looks } from './data/designs.js';
 import { backgrounds, surfaces, lighting, colours, compositions, shadows } from './data/scene.js';
@@ -93,6 +94,21 @@ byId('saveLib').onclick = () => {
   const { locked, photoUrl, ...snapshot } = state;
   addToLibrary({ product: state.product, prompt: buildPrompt(), snapshot });
   render();
+};
+
+byId('generatePreview').onclick = async (e) => {
+  const btn = e.target, note = byId('generateNote');
+  btn.disabled = true; btn.textContent = 'Generating...';
+  try {
+    const url = await generatePreview(buildPrompt());
+    const img = byId('generatedImg');
+    img.src = url; img.hidden = false;
+    note.textContent = 'AI preview ready. Blank placeholder product, your real product stays exact in the copied prompt.';
+  } catch (err) {
+    note.textContent = err.message;
+  } finally {
+    btn.disabled = false; btn.textContent = 'Generate preview';
+  }
 };
 
 render();

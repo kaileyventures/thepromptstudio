@@ -22,9 +22,10 @@
     <div class="card">
       <div class="preview" id="preview"></div>
       <div class="row">
-        <button class="btn btn-plain" type="button" disabled title="Static page: no AI backend connected">Generate preview (needs AI backend)</button>
+        <button class="btn btn-brand" id="generatePreview" type="button">Generate preview</button>
       </div>
-      <p class="note">Live scene sketch. Final image comes from your image tool with the prompt below.</p>
+      <img id="generatedImg" alt="AI generated preview" hidden style="width:100%;border-radius:12px;margin-top:10px">
+      <p class="note" id="generateNote">Live scene sketch. Generate makes an AI preview of this scene.</p>
     </div>
   <section class="section">
     <div class="sec-head"><span class="sec-num">01</span>
