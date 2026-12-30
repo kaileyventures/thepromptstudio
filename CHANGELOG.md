@@ -11,3 +11,5 @@
 - Banner text cleaned, pills removed
 
 - Banner final: camera only, no equipment, no business name
+
+- Banner camera icon from provided SVG, GitHub dark background

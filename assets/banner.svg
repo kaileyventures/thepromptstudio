@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
-  <rect width="1500" height="500" fill="#0B1220"/>
+  <rect width="1500" height="500" fill="#0d1117"/>
   <rect width="1500" height="6" fill="#E06030"/>
 
   <!-- Text block, one left grid -->
@@ -8,45 +8,4 @@
     <text x="96" y="254" font-size="96" font-weight="800" letter-spacing="-2" fill="#FFFFFF">Prompt Studio</text>
     <text x="96" y="320" font-size="27" fill="#C7D2E0">The product photography prompt platform for modern catalogues.</text>
     <text x="96" y="374" font-size="22" letter-spacing="0.5" fill="#8FA3BF">Scene design &#183; Festival presets &#183; Camera control &#183; Captions</text>
-  </g>
-
-  <!-- Camera only, scaled down, centred right -->
-  <g transform="translate(1245 250) scale(0.88) translate(-1218 -232)">
-    <!-- top plate and prism housing -->
-    <path d="M1078 176 L1078 158 Q1078 146 1092 146 L1148 146 L1172 112 Q1178 104 1190 104 L1246 104 Q1258 104 1264 112 L1288 146 L1344 146 Q1358 146 1358 158 L1358 176 Z" fill="#1B2C49" stroke="#3A5A86" stroke-width="2.5"/>
-    <!-- hot shoe -->
-    <rect x="1196" y="88" width="44" height="10" rx="3" fill="#0E1A2E" stroke="#3A5A86" stroke-width="2"/>
-    <rect x="1204" y="98" width="28" height="8" fill="#22385C"/>
-    <!-- mode dial left, shutter dial right -->
-    <circle cx="1112" cy="146" r="17" fill="#0E1A2E" stroke="#4A6FA0" stroke-width="3"/>
-    <path d="M1112 132v8M1100 138l6 5M1124 138l-6 5" stroke="#8FA3BF" stroke-width="3" stroke-linecap="round"/>
-    <circle cx="1324" cy="146" r="17" fill="#0E1A2E" stroke="#4A6FA0" stroke-width="3"/>
-    <circle cx="1324" cy="146" r="6" fill="#E06030"/>
-    <!-- main body -->
-    <rect x="1072" y="172" width="292" height="176" rx="26" fill="#16263F" stroke="#3A5A86" stroke-width="2.5"/>
-    <!-- grip -->
-    <path d="M1310 180 Q1364 184 1364 240 L1364 306 Q1364 348 1322 348 L1310 348 Z" fill="#101E33"/>
-    <path d="M1332 206v104M1346 214v88" stroke="#22385C" stroke-width="6" stroke-linecap="round"/>
-    <!-- body details -->
-    <rect x="1096" y="196" width="54" height="26" rx="7" fill="#E06030"/>
-    <text x="1123" y="214" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">4K</text>
-    <circle cx="1334" cy="198" r="8" fill="#E06030"/>
-    <rect x="1096" y="306" width="66" height="12" rx="6" fill="#22385C"/>
-    <circle cx="1108" cy="262" r="7" fill="#33507A"/>
-    <circle cx="1108" cy="286" r="7" fill="#33507A"/>
-    <!-- lens mount and rings -->
-    <circle cx="1218" cy="262" r="86" fill="#0A1424" stroke="#4A6FA0" stroke-width="3"/>
-    <circle cx="1218" cy="262" r="74" fill="#101E33" stroke="#22385C" stroke-width="10"/>
-    <circle cx="1218" cy="262" r="58" fill="#0B1220" stroke="#E06030" stroke-width="5"/>
-    <!-- focus ring ticks -->
-    <g stroke="#5B7CA6" stroke-width="4" stroke-linecap="round">
-      <path d="M1218 190v12M1268 202l-8 10M1290 244l-12 3M1290 282l-12-3M1268 324l-8-10M1218 336v-12M1168 324l8-10M1146 282l12-3M1146 244l12 3M1168 202l8 10"/>
-    </g>
-    <!-- glass -->
-    <circle cx="1218" cy="262" r="42" fill="#16345E"/>
-    <circle cx="1218" cy="262" r="27" fill="#0E2447"/>
-    <circle cx="1218" cy="262" r="13" fill="#050B16"/>
-    <ellipse cx="1198" cy="238" rx="17" ry="10" fill="#FFFFFF" opacity="0.92" transform="rotate(-32 1198 238)"/>
-    <circle cx="1242" cy="288" r="6" fill="#7FB2E8" opacity="0.85"/>
-  </g>
-</svg>
+  </g><g transform="translate(1120,110) scale(16)"><g transform="translate(0.995,2.98)" fill="#E06030"><circle cx="7.958" cy="6.958" r="2.958"/><path d="M14.666,2.042 L10.953,2.042 L9.937,0.031 L6,0.031 L5,2.042 L1.333,2.042 C0.597,2.042 0,2.639 0,3.375 L0,10.625 C0,11.361 0.597,11.959 1.333,11.959 L14.666,11.959 C15.402,11.959 16,11.361 16,10.625 L16,3.375 C16,2.639 15.402,2.042 14.666,2.042 Z M6.953,0.969 L9.047,0.969 L9.047,2.031 L6.953,2.031 Z M8.002,11.033 C5.764,11.033 3.947,9.221 3.947,6.985 C3.947,4.749 5.763,2.937 8.002,2.937 C10.242,2.937 12.057,4.749 12.057,6.985 C12.057,9.221 10.242,11.033 8.002,11.033 Z M14,4.031 L11.953,4.031 L11.953,2.969 L14,2.969 Z"/></g></g></svg>
