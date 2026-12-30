@@ -7,7 +7,7 @@ No framework, no build step. Open it, pick a scene, copy the prompt.
 
 Vanilla HTML, CSS and JavaScript. The whole thing is about 84 KB.
 
-Live: https://kaileyventures.github.io/prompt-studio/
+Live: https://prompt-studio-7s9.pages.dev/
 
 ## What it does
 

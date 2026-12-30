@@ -17,3 +17,4 @@
 - README footer Developed by line, no bullet
 
 - Live on GitHub Pages, repo public
+- Live on Cloudflare Pages prompt-studio-7s9.pages.dev
