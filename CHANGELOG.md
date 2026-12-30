@@ -3,6 +3,7 @@
 - Modular refactor: js split into core, data and ui layers, css split by component, readable formatting, header comment per module
 
 ## Added
+- Live preview moved to top of page, above product section
 - UI polish: soft depth, header blur, focus ring, press feedback, reduced-motion respect
 - Photo catalog: 20 designs, 16 looks, 40 backgrounds, 24 surfaces, 100 unique matching stock photos, no duplicates, CSS scene fallback, live preview on background photo
 - Modular vanilla rebuild: product, design, finish, library

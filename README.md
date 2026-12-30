@@ -3,7 +3,7 @@
 # Prompt Studio
 
 Product photo prompts for The Disposable Depot, built as a plain web page.
-No framework, no build step. Open it, pick a scene, copy the prompt.
+No framework, no build step. Live preview sits at the top. Open it, pick a scene, copy the prompt.
 
 Vanilla HTML, CSS and JavaScript. The whole thing is about 84 KB plus stock photo thumbnails.
 
@@ -52,7 +52,7 @@ python3 -m http.server 8000
 
 ```text
 prompt-studio/
-├── index.html              page shell, three steps + library
+├── index.html              page shell, preview on top, three steps + library
 ├── css/
 │   ├── tokens.css          colours, spacing, type, base rules
 │   ├── layout.css          page column, header, sections, cards
