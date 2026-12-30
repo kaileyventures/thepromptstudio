@@ -1,3 +1,35 @@
-:root{--bg:#f6f4f1;--surface:#fff;--ink:#211a15;--muted:#756a61;--line:#e7ded5;--brand:#e06030;--brand-dark:#c24e24;--brand-soft:#fdeee7;--chip:#f3eee9;--radius:14px;--font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--font)}
-button,input,select,textarea{font:inherit}:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+/* tokens.css - design tokens and base element rules. */
+
+:root {
+  --bg:#f6f4f1;
+  --surface:#fff;
+  --ink:#211a15;
+  --muted:#756a61;
+  --line:#e7ded5;
+  --brand:#e06030;
+  --brand-dark:#c24e24;
+  --brand-soft:#fdeee7;
+  --chip:#f3eee9;
+  --radius:14px;
+  --font:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:15px/1.5 var(--font);
+}
+
+button,input,select,textarea {
+  font:inherit;
+}
+
+:focus-visible {
+  outline:2px solid var(--brand);
+  outline-offset:2px;
+}

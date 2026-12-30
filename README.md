@@ -46,30 +46,44 @@ python3 -m http.server 8000
 
 ```text
 prompt-studio/
-├── index.html            page shell, three steps + library
+├── index.html              page shell, three steps + library
 ├── css/
-│   ├── tokens.css        colours, spacing, type
-│   ├── layout.css        page column, header, sections
-│   └── components.css    pickers, chips, preview frame, buttons
+│   ├── tokens.css          colours, spacing, type, base rules
+│   ├── layout.css          page column, header, sections, cards
+│   ├── controls.css        buttons, chips, upload, output, library
+│   ├── picker.css          photo picker, option cards, scene thumbs
+│   └── preview.css         live preview frame and dummy jar
 ├── js/
-│   ├── app.js            wiring only, connects everything
-│   ├── state.js          settings, defaults, locks, suggested
-│   ├── prompt.js         prompt, scene prompt, caption, negative
-│   ├── festival.js       festival presets and scoping rules
-│   ├── autopick.js       scene draws, shuffle, no-repeat deck
-│   ├── preview.js        live preview frame and dummy product
-│   ├── pickers.js        photo-card picker, chips, search panel
-│   ├── library.js        saved prompts in localStorage
-│   └── data/
-│       ├── catalog.js    looks, backgrounds, surfaces, lenses
-│       ├── festivals.js  23 festival presets
-│       └── formats.js    11 shot formats
+│   ├── main.js             entry point, wiring only
+│   ├── core/               logic, no DOM
+│   │   ├── state.js        settings, defaults, field locks
+│   │   ├── festival.js     festival presets and scoping rules
+│   │   ├── autopick.js     scene draws, shuffle, no-repeat deck
+│   │   ├── prompt.js       prompt and negative prompt
+│   │   ├── caption.js      fixed caption, 5 hashtags
+│   │   └── library-store.js saved prompts in localStorage
+│   ├── data/               option lists only
+│   │   ├── designs.js      designs and looks
+│   │   ├── scene.js        background, surface, lighting, colour
+│   │   ├── camera.js       angle, lens, aperture, ISO, size
+│   │   ├── product.js      shot type, pack, serving, ideas
+│   │   ├── props.js        props and keep-out lists
+│   │   ├── festivals.js    23 festival presets
+│   │   └── formats.js      11 shot formats
+│   └── ui/                 screen pieces
+│       ├── dom.js          shared DOM helpers
+│       ├── thumb.js        CSS scene thumbnails
+│       ├── photo-picker.js photo-card picker with search
+│       ├── controls.js     chips, toggles, selects
+│       ├── preview.js      live preview frame
+│       └── library-view.js saved prompt list
+├── .planning/              GSD project docs and codebase map
 ├── ROADMAP.md
 └── CHANGELOG.md
 ```
 
-One module, one job. Data files hold lists, logic files hold rules,
-`app.js` only wires them together.
+One module, one job. `data/` holds lists, `core/` holds rules with no
+DOM, `ui/` holds screen pieces, `main.js` only wires them together.
 
 ## How a prompt is built
 

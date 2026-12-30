@@ -1,3 +1,4 @@
+// data/festivals.js - 23 festival presets, religion-scoped.
 // 23 festival presets. Religion scoping is strict:
 // Sikh presets never get diya, dhoop, ghanti or ghat imagery.
 // Hindu ritual props stay inside Hindu presets only.

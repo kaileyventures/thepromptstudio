@@ -1,3 +1,4 @@
+// data/formats.js - 11 wholesale shot formats.
 // Wholesale shot formats. Catalogue sheet is the only one allowed text in image.
 export const formats = [
   { id:'standard', name:'Standard Hero', prompt:'single hero product shot, clean and clear' },

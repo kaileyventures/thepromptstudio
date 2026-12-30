@@ -1,4 +1,7 @@
 # Changelog
+## Improved
+- Modular refactor: js split into core, data and ui layers, css split by component, readable formatting, header comment per module
+
 ## Added
 - Modular vanilla rebuild: product, design, finish, library
 - 23 religion-scoped festival presets, 11 wholesale shot formats
