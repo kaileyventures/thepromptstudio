@@ -199,3 +199,11 @@
   height:100%;
   object-fit:cover;
 }
+
+/* Polish pass: picker depth and selected state. */
+.picker-btn { transition:border-color .15s ease,box-shadow .15s ease; }
+.picker-btn:hover { box-shadow:0 4px 14px rgba(40,25,10,.06); }
+.opt-card { transition:border-color .15s ease,transform .12s ease,box-shadow .15s ease; }
+.opt-card:hover { transform:translateY(-1px); box-shadow:0 8px 18px rgba(40,25,10,.10); }
+.opt-card.on { box-shadow:0 0 0 3px var(--brand-soft); }
+.opt-photo { display:block; }

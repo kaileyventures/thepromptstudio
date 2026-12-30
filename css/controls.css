@@ -182,3 +182,11 @@
   color:var(--muted);
   font-size:12.5px;
 }
+
+/* Polish pass: press feedback and hover states. */
+.btn,.chip { transition:background .15s ease,border-color .15s ease,transform .08s ease; }
+.btn:active,.chip:active { transform:scale(.98); }
+.btn-plain:hover,.chip:hover { border-color:#cdbfab; }
+.chip-on:hover { background:#352a22; }
+.upload { transition:border-color .15s ease,background .15s ease; }
+.upload:hover { background:#fff7f1; }

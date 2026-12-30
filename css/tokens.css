@@ -33,3 +33,11 @@ button,input,select,textarea {
   outline:2px solid var(--brand);
   outline-offset:2px;
 }
+
+/* Polish pass: browser surfaces carry the same palette. */
+body { -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+::selection { background:#f6cdb8; color:var(--ink); }
+input,textarea { caret-color:var(--brand); }
+::placeholder { color:#9a8d80; }
+.picker-grid,.output { scrollbar-width:thin; scrollbar-color:#d8c9ba transparent; }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
